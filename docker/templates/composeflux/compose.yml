@@ -1,6 +1,6 @@
 services:
   composeflux:
-    image: ghcr.io/veerendra2/composeflux:latest@sha256:fc3082e659e706a63dce7a6106ac3691f08af15ac6910e36fcf54bc9dba365f7
+    image: ghcr.io/veerendra2/composeflux:latest@sha256:4a264d7d6da7403d80a6135d95c016a1b7d60cd9aad00265640f3f6f53f428fb
     restart: unless-stopped
 
     volumes:
